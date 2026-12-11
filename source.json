@@ -19,6 +19,33 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.7",
+          "buildVersion": "13",
+          "date": "2026-12-12",
+          "localizedDescription": "新增按账号与系统共享的设置同步（iOS/iPadOS 共享同一份配置，支持服务端管理网页直接编辑下发）；在设置页补齐设备名、单次捕获上限、Wi-Fi 缓存自动下载上限、中继自动下载上限、总容量上限、收件箱/回收站保留时长、连接通知、空间占用与立即清理；暴露并默认开启打开时自动粘贴（autoPaste）；不支持的剪贴板后台捕获与自动接收保持锁定关闭。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.7/Scatter.ipa",
+          "size": 5179391,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.5",
+          "buildVersion": "12",
+          "date": "2026-12-11",
+          "localizedDescription": "下线一次性旧库迁移桥接层，全面采用共享核心生成的平台默认配置、统一标签与连接分类规则，以及类型化 UniFFI 查询与事件接口，精简跨端 JSON 反序列化胶水代码。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.5/Scatter.ipa",
+          "size": 5047999,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.4",
+          "buildVersion": "11",
+          "date": "2026-12-11",
+          "localizedDescription": "同步共享核心条目移除与缩略图缓存清理修复；自动读取剪贴板前先核对系统剪贴板变更计数，减少无效后台请求；保留右滑单次点击永久删除、左滑使用其他 App 打开与本机移除能力。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.4/Scatter.ipa",
+          "size": 5010512,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.3",
           "buildVersion": "10",
           "date": "2026-11-20",
@@ -117,11 +144,11 @@
           "NSLocalNetworkUsageDescription": "连接你的 Scatter 服务器以同步加密的笔记和文件。"
         }
       },
-      "version": "0.9.3",
-      "versionDate": "2026-11-20",
-      "versionDescription": "点 + 直接选取照片；条目左滑可用其他 App 打开，右滑显示 Delete。点 Delete 永久删除同步条目及文件；Remove locally 仅移除当前设备上的条目和文件。已有可信全文的文本可直接复制。",
-      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.3/Scatter.ipa",
-      "size": 5010060
+      "version": "0.9.7",
+      "versionDate": "2026-12-12",
+      "versionDescription": "新增按账号与系统共享的设置同步（iOS/iPadOS 共享同一份配置，支持服务端管理网页直接编辑下发）；在设置页补齐设备名、单次捕获上限、Wi-Fi 缓存自动下载上限、中继自动下载上限、总容量上限、收件箱/回收站保留时长、连接通知、空间占用与立即清理；暴露并默认开启打开时自动粘贴（autoPaste）；不支持的剪贴板后台捕获与自动接收保持锁定关闭。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.7/Scatter.ipa",
+      "size": 5179391
     },
     {
       "name": "SendIt",
