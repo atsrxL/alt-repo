@@ -19,6 +19,24 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.10",
+          "buildVersion": "15",
+          "date": "2026-12-12",
+          "localizedDescription": "全端默认保留期统一为收件箱 7 日、回收站再保留 7 日；修复核心图片剪贴板事件内存放大、缓存过期防卸载本机唯一副本、设置保存失败自动恢复同步、会话失效统一登出、双入口 401 续期与 5 秒常驻「元数据已更新」提示胶囊；修复 iOS 未登录阶段提示丢失、分享扩展缺扩展名补齐、分享重试去重退避、超限自动粘贴重复弹窗以及通知权限与「同系统同步」标注。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.10/Scatter.ipa",
+          "size": 5239400,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.8",
+          "buildVersion": "14",
+          "date": "2026-12-12",
+          "localizedDescription": "设置页全面重排为全中文折叠式菜单（账号与连接、剪贴板、同步与网络、存储与清理、通知与系统、关于），每组头部提供实时状态摘要与「同系统同步」标记；Hub 自动下载上限新增预设档位与自定义字节数入口；系统通知权限已授权后自动隐藏；退出登录移至页底并保留确认提示。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.8/Scatter.ipa",
+          "size": 5209895,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.7",
           "buildVersion": "13",
           "date": "2026-12-12",
@@ -144,11 +162,11 @@
           "NSLocalNetworkUsageDescription": "连接你的 Scatter 服务器以同步加密的笔记和文件。"
         }
       },
-      "version": "0.9.7",
+      "version": "0.9.10",
       "versionDate": "2026-12-12",
-      "versionDescription": "新增按账号与系统共享的设置同步（iOS/iPadOS 共享同一份配置，支持服务端管理网页直接编辑下发）；在设置页补齐设备名、单次捕获上限、Wi-Fi 缓存自动下载上限、中继自动下载上限、总容量上限、收件箱/回收站保留时长、连接通知、空间占用与立即清理；暴露并默认开启打开时自动粘贴（autoPaste）；不支持的剪贴板后台捕获与自动接收保持锁定关闭。",
-      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.7/Scatter.ipa",
-      "size": 5179391
+      "versionDescription": "全端默认保留期统一为收件箱 7 日、回收站再保留 7 日；修复核心图片剪贴板事件内存放大、缓存过期防卸载本机唯一副本、设置保存失败自动恢复同步、会话失效统一登出、双入口 401 续期与 5 秒常驻「元数据已更新」提示胶囊；修复 iOS 未登录阶段提示丢失、分享扩展缺扩展名补齐、分享重试去重退避、超限自动粘贴重复弹窗以及通知权限与「同系统同步」标注。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.10/Scatter.ipa",
+      "size": 5239400
     },
     {
       "name": "SendIt",
