@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/atsrxL/alt-repo/main/source.json
 
 | 应用 | 当前版本 | 最低系统 | 用途 | IPA 发布位置 |
 | --- | --- | --- | --- | --- |
-| Scatter | 0.9.15 | iOS 17 | 加密剪贴板与文件同步 | [scatter-altstore Releases](https://github.com/atsrxL/scatter-altstore/releases) |
+| Scatter | 0.9.16 | iOS 17 | 加密剪贴板与文件同步 | [scatter-altstore Releases](https://github.com/atsrxL/scatter-altstore/releases) |
 | SendIt | 1.0.1 | iOS 16 | 分享上传到 SMB / WebDAV NAS | [sendit Releases](https://github.com/atsrxL/sendit/releases) |
 | F50 Manager | 0.1.0 | iOS 17 | F50 蓝牙管理 | [F50Manager-iOS Releases](https://github.com/atsrxL/F50Manager-iOS/releases) |
 | 映流 FlowStream | 0.9.2 | iOS 16 | SMB / WebDAV 视频播放器 | [FlowStream Releases](https://github.com/atsrxL/FlowStream/releases) |

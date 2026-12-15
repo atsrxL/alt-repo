@@ -12,12 +12,21 @@
       "bundleIdentifier": "to.scatter.ios",
       "developerName": "atsrxl",
       "subtitle": "在设备之间同步文字、链接、图片与文件",
-      "localizedDescription": "连接你自己的 Scatter 服务器，所有内容在设备上端到端加密后经服务器中转，服务器解不开内容。\n\n• 填写内外网地址与账号，测试连接自动核验服务器身份后登录\n• 登录后只读显示账号与服务器，不同账号使用独立资料库\n• 收件箱、归档、回收站、标签与搜索\n• 文字笔记、文件、相册、剪贴板导入\n• 分享扩展：从任意 App 分享到 Scatter\n• 其他设备离线时也能从服务器缓存取回文件\n\niOS 版全部走服务器中转，不做局域网直连。",
+      "localizedDescription": "连接你自己的 Scatter 服务器，所有内容在设备上端到端加密后经服务器中转，服务器解不开内容。\n\n• 填写内外网地址与账号，测试连接自动核验服务器身份后登录\n• 登录后只读显示账号与服务器，不同账号使用独立资料库\n• 收件箱、归档、回收站、设备分类、手动标签与搜索\n• iPad 分栏浏览与图文预览，支持窄窗口\n• 便笺、文件、文件夹、相册、相机和剪贴板导入\n• 在设置中开启「最近项目」小组件，查看收件箱摘要\n• 分享扩展：从任意 App 分享到 Scatter\n• 其他设备离线时也能从服务器缓存取回文件\n\niOS 版全部走服务器中转，不做局域网直连。",
       "iconURL": "https://raw.githubusercontent.com/atsrxL/alt-repo/main/apps/scatter/icon.png",
       "tintColor": "#7564CF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.9.16",
+          "buildVersion": "18",
+          "date": "2026-12-15",
+          "localizedDescription": "新版 iPhone 工具栏整合资料库、搜索和多选。iPad 支持可收起的三栏布局与选中项预览，窄窗口自动调整。新增可选的「最近项目」小组件，并更新图文预览、登录、连接和设置。轻点 + 直接选取照片。在更多菜单中拍照时才需要相机权限。请保留分享和小组件扩展，并使用相同的 App Group 重签。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.16/Scatter.ipa",
+          "size": 5864895,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.9.15",
           "buildVersion": "17",
@@ -177,14 +186,15 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "连接你的 Scatter 服务器以同步加密的笔记和文件。"
+          "NSLocalNetworkUsageDescription": "连接你的 Scatter 服务器以同步加密的笔记和文件。",
+          "NSCameraUsageDescription": "拍照并将照片添加到当前 Scatter 资料库。"
         }
       },
-      "version": "0.9.15",
+      "version": "0.9.16",
       "versionDate": "2026-12-15",
-      "versionDescription": "导入、下载或移除内容后，设置页会同步更新本机已用空间。资料库查询与其他客户端保持一致，并减少编辑标签时的重复刷新。",
-      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.15/Scatter.ipa",
-      "size": 5272421
+      "versionDescription": "新版 iPhone 工具栏整合资料库、搜索和多选。iPad 支持可收起的三栏布局与选中项预览，窄窗口自动调整。新增可选的「最近项目」小组件，并更新图文预览、登录、连接和设置。轻点 + 直接选取照片。在更多菜单中拍照时才需要相机权限。请保留分享和小组件扩展，并使用相同的 App Group 重签。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.16/Scatter.ipa",
+      "size": 5864895
     },
     {
       "name": "SendIt",
