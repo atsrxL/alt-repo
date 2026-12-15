@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "0.9.17",
+      "buildVersion": "19",
+      "date": "2026-12-16",
+      "localizedDescription": "同步更新共享核心。包含 iPhone 原生资料库、iPad 分栏预览和最近条目小组件。使用分享扩展及小组件时，请为主应用和两个扩展签入同一 App Group。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.17/Scatter.ipa",
+      "size": 5865652,
+      "minOSVersion": "17.0"
+    },
+    {
       "version": "0.9.16",
       "buildVersion": "18",
       "date": "2026-12-15",

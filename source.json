@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.17",
+          "buildVersion": "19",
+          "date": "2026-12-16",
+          "localizedDescription": "同步更新共享核心。包含 iPhone 原生资料库、iPad 分栏预览和最近条目小组件。使用分享扩展及小组件时，请为主应用和两个扩展签入同一 App Group。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.17/Scatter.ipa",
+          "size": 5865652,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.16",
           "buildVersion": "18",
           "date": "2026-12-15",
@@ -190,11 +199,11 @@
           "NSCameraUsageDescription": "拍照并将照片添加到当前 Scatter 资料库。"
         }
       },
-      "version": "0.9.16",
-      "versionDate": "2026-12-15",
-      "versionDescription": "新版 iPhone 工具栏整合资料库、搜索和多选。iPad 支持可收起的三栏布局与选中项预览，窄窗口自动调整。新增可选的「最近项目」小组件，并更新图文预览、登录、连接和设置。轻点 + 直接选取照片。在更多菜单中拍照时才需要相机权限。请保留分享和小组件扩展，并使用相同的 App Group 重签。",
-      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.16/Scatter.ipa",
-      "size": 5864895
+      "version": "0.9.17",
+      "versionDate": "2026-12-16",
+      "versionDescription": "同步更新共享核心。包含 iPhone 原生资料库、iPad 分栏预览和最近条目小组件。使用分享扩展及小组件时，请为主应用和两个扩展签入同一 App Group。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.17/Scatter.ipa",
+      "size": 5865652
     },
     {
       "name": "SendIt",
