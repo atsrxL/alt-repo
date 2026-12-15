@@ -13,10 +13,60 @@
         "imageURL": "https://raw.githubusercontent.com/atsrxL/alt-repo/main/apps/pi-vnc/screenshot-h264.png",
         "width": 1488,
         "height": 2266
+      },
+      {
+        "imageURL": "https://raw.githubusercontent.com/atsrxL/alt-repo/main/apps/pi-vnc/screenshot-landscape.png",
+        "width": 2266,
+        "height": 1488
       }
     ]
   },
   "versions": [
+    {
+      "version": "0.1.7",
+      "buildVersion": "8",
+      "date": "2026-11-10",
+      "localizedDescription": "• 摇杆改为匀速移动，不随推动幅度加速；推到边缘时速度 2×",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/pi-vnc-v0.1.7/PiVNC.ipa",
+      "size": 231715,
+      "minOSVersion": "18.0"
+    },
+    {
+      "version": "0.1.6",
+      "buildVersion": "7",
+      "date": "2026-11-09",
+      "localizedDescription": "• 横屏右侧：左 / 中 / 右三个鼠标键移到摇杆下方",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/pi-vnc-v0.1.6/PiVNC.ipa",
+      "size": 231727,
+      "minOSVersion": "18.0"
+    },
+    {
+      "version": "0.1.5",
+      "buildVersion": "6",
+      "date": "2026-11-09",
+      "localizedDescription": "• 新增全屏模式（配合外接蓝牙键盘）：隐藏屏幕键盘和控件，画面铺满，整个屏幕都是触控板\n• 双指上下滑动滚动",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/pi-vnc-v0.1.5/PiVNC.ipa",
+      "size": 231728,
+      "minOSVersion": "18.0"
+    },
+    {
+      "version": "0.1.4",
+      "buildVersion": "5",
+      "date": "2026-11-09",
+      "localizedDescription": "• 横屏：整个画面也是触控板（相对移动，点击在光标当前位置）\n• 横屏右侧新增左键锁、左 / 中 / 右键和摇杆（小红点逻辑，偏移越大越快）",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/pi-vnc-v0.1.4/PiVNC.ipa",
+      "size": 229836,
+      "minOSVersion": "18.0"
+    },
+    {
+      "version": "0.1.3",
+      "buildVersion": "4",
+      "date": "2026-11-09",
+      "localizedDescription": "• 新横屏布局：左侧窄条放 2× 加速和滚轮，中间 16:9 大画面，右侧状态卡片 + 触控板，底部全宽键盘\n• 打开应用或从后台返回时，用已保存的地址和钥匙串密码自动连接",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/pi-vnc-v0.1.3/PiVNC.ipa",
+      "size": 219178,
+      "minOSVersion": "18.0"
+    },
     {
       "version": "0.1.2",
       "buildVersion": "3",
