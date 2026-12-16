@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "0.9.18",
+      "buildVersion": "20",
+      "date": "2026-12-16",
+      "localizedDescription": "轻点资料库的「＋」展开添加菜单。修复部分重签环境下已登录却无法保存分享的问题。请保留分享扩展和小组件，并为主应用和两个扩展授予同一个 App Group。更新后请先打开一次 Scatter。",
+      "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.18/Scatter.ipa",
+      "size": 6065456,
+      "minOSVersion": "17.0"
+    },
+    {
       "version": "0.9.17",
       "buildVersion": "19",
       "date": "2026-12-16",
