@@ -461,6 +461,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-25",
+          "localizedDescription": "• 新增键盘按键外框自定义配置：支持 0.0–3.0pt 外框宽度滑块、7 套 OLED 快捷色板预设、原生全色盘/透明度取色器及设置页实时键帽预览\n• 支持独立选择是否将自定义外框色同步应用到 Esc / Enter 强调键，粗外框自动内缩绘制避免渗边",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.1.1/BtInput.ipa",
+          "size": 847394,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "2",
           "date": "2026-12-25",
@@ -486,11 +495,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "versionDate": "2026-12-25",
-      "versionDescription": "• 大幅提升光标顺滑度：修复鼠标移动期间触发整屏 SwiftUI/CoreGraphics 重绘的掉帧瓶颈，触点与滚轮滑块改用 GPU 图层零重绘渲染，新增 EMA 速度平滑与 120Hz 8ms 分步平滑插值\n• 新增顶栏一键「上下互换」按钮，支持随时切换上键下鼠 / 上鼠下键（分隔条拖动方向自动适配）\n• 新增震动触觉反馈（轻柔 / 标准 / 强劲），支持按键、修饰键锁定、点击、拖拽与滚轮刻度；无内置震动马达的 iPad 设备自动提供分层声学触感模拟",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.1.0/BtInput.ipa",
-      "size": 815021
+      "versionDescription": "• 新增键盘按键外框自定义配置：支持 0.0–3.0pt 外框宽度滑块、7 套 OLED 快捷色板预设、原生全色盘/透明度取色器及设置页实时键帽预览\n• 支持独立选择是否将自定义外框色同步应用到 Esc / Enter 强调键，粗外框自动内缩绘制避免渗边",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.1.1/BtInput.ipa",
+      "size": 847394
     }
   ],
   "news": []
