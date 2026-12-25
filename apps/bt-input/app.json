@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.2.2",
+      "buildVersion": "6",
+      "date": "2026-12-26",
+      "localizedDescription": "• 彻底修复触控板「点一下、按住拖动」容易被误判为双击的问题：改为标准延迟提交首击状态机，轻点后 220ms 内再次落指并按住（≥135ms）或滑动（≥4pt）时，不再先发出一次单击释放，而是直接合并为单次左键按住拖移（DOWN → MOVE → UP），避免在安卓上触发双击选中/打开\n• 判定拖动期间自动原位缓冲微小位移并在左键按下后再补发，避免开始拖拽前光标滑离滚动条或窗口边缘；同时真正的快速双击会以 55ms 间隔稳定触发（满足 Android 40ms 最小双击间隔），点击后在远处落指可立即提交单击并移动光标",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.2.2/BtInput.ipa",
+      "size": 973855,
+      "minOSVersion": "16.0"
+    },
+    {
       "version": "1.2.1",
       "buildVersion": "5",
       "date": "2026-12-25",
