@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.2.0",
+      "buildVersion": "4",
+      "date": "2026-12-25",
+      "localizedDescription": "• 解决同 Apple ID 的 iPhone/Mac 静默误连与误输入：改为严格单主机定向发送（不再向所有已订阅主机群发），连接面板新增已接入主机列表、备注名、单选锁定与永久屏蔽黑名单；默认开启目标主机挂载完成 1.5 秒后自动停止广播\n• 重做 iPad 声学微震与键音引擎：改用 AVAudioEngine 低延迟合成 85–120Hz 低频共振脉冲与机械轴点击波形，可穿透 iPad 静音开关且不打断背景音频，支持低频微震 / 机械轴混合 / 仅清脆键音及设置页实时试听",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.2.0/BtInput.ipa",
+      "size": 936300,
+      "minOSVersion": "16.0"
+    },
+    {
       "version": "1.1.1",
       "buildVersion": "3",
       "date": "2026-12-25",

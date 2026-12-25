@@ -461,6 +461,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-25",
+          "localizedDescription": "• 解决同 Apple ID 的 iPhone/Mac 静默误连与误输入：改为严格单主机定向发送（不再向所有已订阅主机群发），连接面板新增已接入主机列表、备注名、单选锁定与永久屏蔽黑名单；默认开启目标主机挂载完成 1.5 秒后自动停止广播\n• 重做 iPad 声学微震与键音引擎：改用 AVAudioEngine 低延迟合成 85–120Hz 低频共振脉冲与机械轴点击波形，可穿透 iPad 静音开关且不打断背景音频，支持低频微震 / 机械轴混合 / 仅清脆键音及设置页实时试听",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.2.0/BtInput.ipa",
+          "size": 936300,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "3",
           "date": "2026-12-25",
@@ -495,11 +504,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.1.1",
+      "version": "1.2.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "• 新增键盘按键外框自定义配置：支持 0.0–3.0pt 外框宽度滑块、7 套 OLED 快捷色板预设、原生全色盘/透明度取色器及设置页实时键帽预览\n• 支持独立选择是否将自定义外框色同步应用到 Esc / Enter 强调键，粗外框自动内缩绘制避免渗边",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.1.1/BtInput.ipa",
-      "size": 847394
+      "versionDescription": "• 解决同 Apple ID 的 iPhone/Mac 静默误连与误输入：改为严格单主机定向发送（不再向所有已订阅主机群发），连接面板新增已接入主机列表、备注名、单选锁定与永久屏蔽黑名单；默认开启目标主机挂载完成 1.5 秒后自动停止广播\n• 重做 iPad 声学微震与键音引擎：改用 AVAudioEngine 低延迟合成 85–120Hz 低频共振脉冲与机械轴点击波形，可穿透 iPad 静音开关且不打断背景音频，支持低频微震 / 机械轴混合 / 仅清脆键音及设置页实时试听",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.2.0/BtInput.ipa",
+      "size": 936300
     }
   ],
   "news": []
