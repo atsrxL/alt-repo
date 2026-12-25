@@ -1,0 +1,29 @@
+{
+  "name": "Bt-input",
+  "bundleIdentifier": "com.atsrxl.btinput",
+  "developerName": "atsrxL",
+  "subtitle": "iPad mini 7 蓝牙键鼠外设（BLE HOGP）",
+  "localizedDescription": "专为 iPad mini 7（8.3 英寸横屏）设计的纯原生蓝牙键鼠程序（方案 C · OLED 纯黑双手侧翼版），基于标准 BLE HOGP（0x1812）协议，免服务端直接配对控制安卓平板等主机。\n\n• 上半部分：OLED 高对比全尺寸多指触控键盘（默认 75% 16u 全功能含 F1–F12、独立导航键与倒 T 方向键，一键切换 104 含小键盘）；支持 6 键无冲、粘滞/双击锁定修饰键与同步自安卓的 Caps/Num LED\n• 下半部分：双手侧翼多指触控板 — 左侧拇指区（按住左键+右手触控板无缝拖拽、右键菜单、安卓返回、主页、多任务），中央高精度径向触控板（速度加速曲线、单指轻点/双击拖移、双指滚动/右键、三指安卓手势），右侧单指滚轮条 + 一键中/英输入法（Ctrl+Space）+ 音量/播停\n• 中间可拖拽分隔条自由微调键盘高度占比（38%–66%），全屏延迟系统边缘手势防止误触\n\n未签名 IPA，请使用 AltStore / SideStore / Feather 自行重签安装。",
+  "iconURL": "https://raw.githubusercontent.com/atsrxL/alt-repo/main/apps/bt-input/icon.png",
+  "tintColor": "3B82F6",
+  "category": "utilities",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "buildVersion": "1",
+      "date": "2026-12-25",
+      "localizedDescription": "首个版本（方案 C · OLED 纯黑双手侧翼版）：适配 iPad mini 7 横屏，上半部 75%/104 多指键盘，下半部左手拖拽/返回 + 中央触控板 + 右侧单指滚轮条与输入法快捷键，基于 BLE HOGP 直连安卓平板。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.0.0/BtInput.ipa",
+      "size": 781391,
+      "minOSVersion": "16.0"
+    }
+  ],
+  "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "Bt-input 需要使用蓝牙将 iPad 模拟为标准无线键鼠设备，以便直接配对并控制安卓平板等主机。",
+      "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
+    }
+  }
+}
