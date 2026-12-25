@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.2.1",
+      "buildVersion": "5",
+      "date": "2026-12-25",
+      "localizedDescription": "• 彻底修复屏蔽 iPhone 后对方无法呼出软键盘的问题：对已屏蔽或非锁定主机拒绝 HID 描述符（Report Map / HID Info）读取（Read Not Permitted），阻止 iOS 挂载幽灵外接键盘；点击「屏蔽此主机」时立即重载 GATT 服务（发送 Service Changed）当场踢掉已挂载的外接键盘，并新增手动「刷新 GATT 踢出残留外接键盘」按钮\n• 修复屏蔽当前主机或关闭自动停播开关后蓝牙广播永久停止、以及仅断鼠标保留键盘时不恢复广播的 Bug，统一由状态机自动恢复广播\n• 新增「配对新主机（90s 窗口）」与「严格锁定唯一目标」开关：已锁定主机离线时不再被同 Apple ID 设备或仅订阅电量通道的设备抢占；发送队列与 120Hz 鼠标子帧绑定目标主机 ID，切换或屏蔽目标时彻底隔离旧输入包\n• 连接诊断页补充安卓重配提示，并将完整挂载后的自动停播稳定等待调整为 3.5 秒",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.2.1/BtInput.ipa",
+      "size": 966939,
+      "minOSVersion": "16.0"
+    },
+    {
       "version": "1.2.0",
       "buildVersion": "4",
       "date": "2026-12-25",
