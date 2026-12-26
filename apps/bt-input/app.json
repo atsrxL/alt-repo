@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.3.2",
+      "buildVersion": "9",
+      "date": "2026-12-26",
+      "localizedDescription": "• 单指移动和拖拽使用 coalescedTouches 读取系统提供的额外触摸采样点，按每个点的时间戳计算速度和位移。双指和三指手势保持原有判定方式。\n• 优先使用真实中间点，避免对同一批采样重复插值。原平滑开关改为「单个采样点时补帧」，关闭后仍可使用额外采样点。\n• 蓝牙诊断页新增「最近一次连续移动」。单指连续滑动约一秒后，点击顶部蓝牙状态即可查看估算采样率、触摸回调次数和额外采样点数。采样率不含补帧，蓝牙与主机接收频率可能不同。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.2/BtInput.ipa",
+      "size": 1019931,
+      "minOSVersion": "16.0"
+    },
+    {
       "version": "1.3.1",
       "buildVersion": "8",
       "date": "2026-12-26",

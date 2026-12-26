@@ -461,6 +461,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "9",
+          "date": "2026-12-26",
+          "localizedDescription": "• 单指移动和拖拽使用 coalescedTouches 读取系统提供的额外触摸采样点，按每个点的时间戳计算速度和位移。双指和三指手势保持原有判定方式。\n• 优先使用真实中间点，避免对同一批采样重复插值。原平滑开关改为「单个采样点时补帧」，关闭后仍可使用额外采样点。\n• 蓝牙诊断页新增「最近一次连续移动」。单指连续滑动约一秒后，点击顶部蓝牙状态即可查看估算采样率、触摸回调次数和额外采样点数。采样率不含补帧，蓝牙与主机接收频率可能不同。",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.2/BtInput.ipa",
+          "size": 1019931,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "8",
           "date": "2026-12-26",
@@ -540,11 +549,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.3.1",
+      "version": "1.3.2",
       "versionDate": "2026-12-26",
-      "versionDescription": "• 改善长时间休眠后的蓝牙重连。回到前台时核对系统订阅，离开超过 30 秒且没有输入订阅或近期 HID 活动时，自动刷新广播。前台断线后 12 秒仍无输入订阅时，再检查连接状态。\n• 支持恢复系统保留的蓝牙服务和订阅。手动暂停广播的设置会保留，配对窗口按实际到期时间关闭。\n• 诊断页新增「刷新广播，重试已有连接」。若主机一直显示「正在连接」，可先刷新广播，再在主机蓝牙列表中点原设备重连，无需先删除配对。\n• 优化连接状态和诊断日志，区分主机访问受限、仅订阅电量和未收到键鼠请求等情况。",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.1/BtInput.ipa",
-      "size": 1010866
+      "versionDescription": "• 单指移动和拖拽使用 coalescedTouches 读取系统提供的额外触摸采样点，按每个点的时间戳计算速度和位移。双指和三指手势保持原有判定方式。\n• 优先使用真实中间点，避免对同一批采样重复插值。原平滑开关改为「单个采样点时补帧」，关闭后仍可使用额外采样点。\n• 蓝牙诊断页新增「最近一次连续移动」。单指连续滑动约一秒后，点击顶部蓝牙状态即可查看估算采样率、触摸回调次数和额外采样点数。采样率不含补帧，蓝牙与主机接收频率可能不同。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.2/BtInput.ipa",
+      "size": 1019931
     }
   ],
   "news": []
