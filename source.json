@@ -461,6 +461,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "8",
+          "date": "2026-12-26",
+          "localizedDescription": "• 改善长时间休眠后的蓝牙重连。回到前台时核对系统订阅，离开超过 30 秒且没有输入订阅或近期 HID 活动时，自动刷新广播。前台断线后 12 秒仍无输入订阅时，再检查连接状态。\n• 支持恢复系统保留的蓝牙服务和订阅。手动暂停广播的设置会保留，配对窗口按实际到期时间关闭。\n• 诊断页新增「刷新广播，重试已有连接」。若主机一直显示「正在连接」，可先刷新广播，再在主机蓝牙列表中点原设备重连，无需先删除配对。\n• 优化连接状态和诊断日志，区分主机访问受限、仅订阅电量和未收到键鼠请求等情况。",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.1/BtInput.ipa",
+          "size": 1010866,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "7",
           "date": "2026-12-26",
@@ -531,11 +540,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.3.0",
+      "version": "1.3.1",
       "versionDate": "2026-12-26",
-      "versionDescription": "• 中央双指上下滚动，平行横移不再滚动。张开双指放大，合拢缩小。缩放通过快捷键分级完成，需接收端应用支持。\n• 右侧滚轮条支持单指横向或纵向滚动，可配合 Ctrl、Shift、Alt、Meta 使用。修复短滚后误触右键和组合滚动后修饰键意外粘滞。\n• 三指左滑切到上一个应用，右滑切到下一个应用，上下滑暂不绑定。可在设置中选择 macOS 或 Windows / Android 快捷键。\n• 轻点后再次落指，按住 100 毫秒或移动 3pt 即可拖移。等待第二次触摸的时间默认 280 毫秒，可调至 180–400 毫秒。\n• 中英输入法移至左侧，右键菜单移至右侧。改善窄屏顶栏显示。",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.0/BtInput.ipa",
-      "size": 990798
+      "versionDescription": "• 改善长时间休眠后的蓝牙重连。回到前台时核对系统订阅，离开超过 30 秒且没有输入订阅或近期 HID 活动时，自动刷新广播。前台断线后 12 秒仍无输入订阅时，再检查连接状态。\n• 支持恢复系统保留的蓝牙服务和订阅。手动暂停广播的设置会保留，配对窗口按实际到期时间关闭。\n• 诊断页新增「刷新广播，重试已有连接」。若主机一直显示「正在连接」，可先刷新广播，再在主机蓝牙列表中点原设备重连，无需先删除配对。\n• 优化连接状态和诊断日志，区分主机访问受限、仅订阅电量和未收到键鼠请求等情况。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.3.1/BtInput.ipa",
+      "size": 1010866
     }
   ],
   "news": []
