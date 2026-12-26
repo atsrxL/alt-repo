@@ -10,6 +10,15 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.5.1",
+      "buildVersion": "12",
+      "date": "2026-12-26",
+      "localizedDescription": "• 修复部分 iPad 在打开应用时因系统还原旧蓝牙服务描述符而立即退出的问题。冷启动时重新注册相同的键鼠服务，保留原有布局、主机锁定和屏蔽设置。\n• 应用仍在后台运行时，回到前台会继续核对当前订阅。应用进程完全退出后，若主机未自动连接，请在蓝牙列表中点原设备重连。\n• 请沿用原签名团队和应用标识覆盖安装，无需先删除应用或忽略蓝牙设备。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.1/BtInput.ipa",
+      "size": 1042808,
+      "minOSVersion": "16.0"
+    },
+    {
       "version": "1.5.0",
       "buildVersion": "11",
       "date": "2026-12-26",

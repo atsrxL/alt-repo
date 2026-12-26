@@ -461,6 +461,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "12",
+          "date": "2026-12-26",
+          "localizedDescription": "• 修复部分 iPad 在打开应用时因系统还原旧蓝牙服务描述符而立即退出的问题。冷启动时重新注册相同的键鼠服务，保留原有布局、主机锁定和屏蔽设置。\n• 应用仍在后台运行时，回到前台会继续核对当前订阅。应用进程完全退出后，若主机未自动连接，请在蓝牙列表中点原设备重连。\n• 请沿用原签名团队和应用标识覆盖安装，无需先删除应用或忽略蓝牙设备。",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.1/BtInput.ipa",
+          "size": 1042808,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "11",
           "date": "2026-12-26",
@@ -567,11 +576,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "versionDate": "2026-12-26",
-      "versionDescription": "• 新增五行 60% 文字输入布局，保留常用修饰键、退格、Del 和独立方向键。顶栏与设置统一使用 60%、75%、100% 名称，原有布局选择会保留。\n• 键盘区可选三指上下左右滑动，每 16pt 连发一次对应方向键，支持连续转向。默认关闭，关闭时按键无需等待手势识别。此开关与触控板手势相互独立。\n• 长按键鼠分隔条 300 毫秒，待高亮后上下拖动即可调节高度。双击分隔条互换键盘和触控板，保留原高度比例。\n• 优化布局切换时的按键释放和窄屏按钮文字。更新时请沿用原签名团队和应用标识覆盖安装，优先在主机蓝牙列表点原设备重连。",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.0/BtInput.ipa",
-      "size": 1048707
+      "versionDescription": "• 修复部分 iPad 在打开应用时因系统还原旧蓝牙服务描述符而立即退出的问题。冷启动时重新注册相同的键鼠服务，保留原有布局、主机锁定和屏蔽设置。\n• 应用仍在后台运行时，回到前台会继续核对当前订阅。应用进程完全退出后，若主机未自动连接，请在蓝牙列表中点原设备重连。\n• 请沿用原签名团队和应用标识覆盖安装，无需先删除应用或忽略蓝牙设备。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.1/BtInput.ipa",
+      "size": 1042808
     }
   ],
   "news": []
