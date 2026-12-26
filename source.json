@@ -454,12 +454,21 @@
       "bundleIdentifier": "com.atsrxl.btinput",
       "developerName": "atsrxL",
       "subtitle": "iPad mini 7 蓝牙键鼠外设（BLE HOGP）",
-      "localizedDescription": "将 iPad 变成蓝牙键盘和触控板。通过标准 BLE HID 协议直接配对，接收端无需另装应用。界面针对 iPad mini 横屏优化。\n\n• 可切换 75% 和 104 键布局，支持多键组合、粘滞与双击锁定修饰键，以及 Caps Lock 和 Num Lock 状态显示。Win 和 Mac 模式保留修饰键位置，切换键帽、输入法和应用切换快捷键。\n• 触控板支持单指移动、轻点与拖放，双指轻点右键、纵向滚动。双指和三指横滑可独立设置，默认分别为鼠标后退/前进和左右方向键。\n• 左侧提供左键拖拽、输入法、应用切换、主页和安卓返回。右侧提供横纵滚轮、中键和媒体键。中键可双击锁定、单击解锁。\n• 可交换键盘与触控板的上下位置，拖动分隔条调整高度。底部 10pt 内起始的触摸会被忽略。\n\n未签名 IPA，请使用 AltStore、SideStore 或 Feather 重签安装。",
+      "localizedDescription": "将 iPad 变成蓝牙键盘和触控板。通过标准 BLE HID 协议直接配对，接收端无需另装应用。界面针对 iPad mini 横屏优化。\n\n• 可切换 60%、75% 和 100% 布局，分别适合五行文字输入、日常键鼠操作和使用独立数字小键盘。支持多键组合、粘滞与双击锁定修饰键，以及 Caps Lock 和 Num Lock 状态显示。Win 和 Mac 模式保留修饰键位置，切换键帽、输入法和应用切换快捷键。\n• 键盘区可以开启三指滑动方向键，向上下左右每滑动 16pt 发送一次方向键。默认关闭，关闭时按键立即响应。\n• 触控板支持单指移动、轻点与拖放，双指轻点右键、纵向滚动。双指和三指横滑可独立设置，默认分别为鼠标后退/前进和左右方向键。\n• 左侧提供左键拖拽、输入法、应用切换、主页和安卓返回。右侧提供横纵滚轮、中键和媒体键。中键可双击锁定、单击解锁。\n• 长按分隔条 0.3 秒后拖动调节高度，双击可互换键盘与触控板并保留高度。底部 10pt 内起始的触摸会被忽略。\n\n未签名 IPA，请使用 AltStore、SideStore 或 Feather 重签安装。",
       "iconURL": "https://raw.githubusercontent.com/atsrxL/alt-repo/main/apps/bt-input/icon.png",
       "tintColor": "3B82F6",
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "11",
+          "date": "2026-12-26",
+          "localizedDescription": "• 新增五行 60% 文字输入布局，保留常用修饰键、退格、Del 和独立方向键。顶栏与设置统一使用 60%、75%、100% 名称，原有布局选择会保留。\n• 键盘区可选三指上下左右滑动，每 16pt 连发一次对应方向键，支持连续转向。默认关闭，关闭时按键无需等待手势识别。此开关与触控板手势相互独立。\n• 长按键鼠分隔条 300 毫秒，待高亮后上下拖动即可调节高度。双击分隔条互换键盘和触控板，保留原高度比例。\n• 优化布局切换时的按键释放和窄屏按钮文字。更新时请沿用原签名团队和应用标识覆盖安装，优先在主机蓝牙列表点原设备重连。",
+          "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.0/BtInput.ipa",
+          "size": 1048707,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.4.0",
           "buildVersion": "10",
@@ -558,11 +567,11 @@
           "NSBluetoothPeripheralUsageDescription": "Bt-input 需要使用蓝牙广播 HID 键鼠服务，供安卓平板发现和配对。"
         }
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "versionDate": "2026-12-26",
-      "versionDescription": "• 触控板双指、三指横滑可分别设为鼠标后退/前进、左右方向键或关闭。双指默认横滑 48pt 触发一次后退或前进，全部抬手后重置。三指默认每滑动 16pt 发送一次方向键。\n• 双指轻点仍为右键，上下滑动滚页。移除捏合缩放和三指轻点中键，四指、五指不分配动作。升级时保留已关闭的三指横滑，以及原有的三指轻点安卓返回或主页设置。\n• Win 和 Mac 模式保持修饰键位置和键码一致，切换键帽与快捷键。左侧输入法分别发送 Win + Space 和 Ctrl + Space，切换应用分别发送 Alt + Tab 和 ⌘ + Tab。切换应用与安卓返回已交换位置。\n• 右侧鼠标中键可按住拖动、双击锁定、单击解锁。修复快速拖动误锁、侧翼隐藏或切换主机后锁定残留，以及触摸取消后修饰键误粘滞的问题。\n• 键鼠区延伸至屏幕底部，忽略从最下方 10pt 开始的触摸，已开始的拖动和按键仍可滑到边缘。",
-      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.4.0/BtInput.ipa",
-      "size": 1035618
+      "versionDescription": "• 新增五行 60% 文字输入布局，保留常用修饰键、退格、Del 和独立方向键。顶栏与设置统一使用 60%、75%、100% 名称，原有布局选择会保留。\n• 键盘区可选三指上下左右滑动，每 16pt 连发一次对应方向键，支持连续转向。默认关闭，关闭时按键无需等待手势识别。此开关与触控板手势相互独立。\n• 长按键鼠分隔条 300 毫秒，待高亮后上下拖动即可调节高度。双击分隔条互换键盘和触控板，保留原高度比例。\n• 优化布局切换时的按键释放和窄屏按钮文字。更新时请沿用原签名团队和应用标识覆盖安装，优先在主机蓝牙列表点原设备重连。",
+      "downloadURL": "https://github.com/atsrxL/alt-repo/releases/download/bt-input-v1.5.0/BtInput.ipa",
+      "size": 1048707
     }
   ],
   "news": []
